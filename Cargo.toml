@@ -1,0 +1,17 @@
+[package]
+name = "crafted-nation"
+version = "0.0.1"
+edition = "2024"
+default-run = "game"
+
+[dependencies]
+
+[[bin]]
+name = "game"
+path = "src/game/main.rs"
+
+[lib]
+name = "engine"
+path = "src/engine/lib.rs"
+
+
