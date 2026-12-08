@@ -9,3 +9,8 @@ pub(super) struct Person {
     /// TODO: a lot more stats here
     home: lot::Lot,
 }
+
+struct Relationship {
+    source: Person,
+    subjcet: Person,
+}
