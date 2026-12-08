@@ -1,6 +1,6 @@
 enum LotCategory {
     Residential,
-    Commercial,
+    Community,
     /// TODO: any better?
     Workplace,
 }
