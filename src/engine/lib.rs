@@ -1,3 +1,2 @@
-fn hello_engine() {
-    println!("Hello, engine!");
-}
+mod lot;
+mod person;
