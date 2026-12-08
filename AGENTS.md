@@ -49,9 +49,9 @@ Repository access does not authorize access to unrelated files, personal informa
 
 ### 3.2. Write access
 
-The only file AI agents are permitted to create or modify is:
+The only file AI agents are permitted to create or modify is `docs/TODO.md`, and the following small, handpick set of files:
 
-`docs/TODO.md`
+- `docs/decision-corpus.md`
 
 All other files are strictly read-only, including:
 
